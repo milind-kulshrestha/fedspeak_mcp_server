@@ -25,8 +25,8 @@ This server provides a Model Context Protocol (MCP) interface for accessing and 
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/fomc-mcp-server.git
-cd fomc-mcp-server
+git clone https://github.com/milind-kulshrestha/fedspeak_mcp_server.git
+cd fedspeak_mcp_server
 
 # Create a virtual environment
 python -m venv venv
@@ -55,10 +55,6 @@ The server can be configured using environment variables:
 ### Running the Server
 
 ```bash
-# Run directly
-python -m fedspeak
-
-# Or using the installed script
 fedspeak
 ```
 
@@ -76,7 +72,7 @@ To use with Claude for Desktop, add this server to your Claude configuration fil
       "command": "uv",
       "args": [
         "--directory",
-        "/Users/mk/Documents/Python/AI Playground/mcp/fedspeak/src/fedspeak",
+        "<PATH_TO_FEDSPEAK_MCP_SERVER>",
         "run",
         "fedspeak"
       ],
@@ -88,7 +84,7 @@ To use with Claude for Desktop, add this server to your Claude configuration fil
 }
 ```
 
-> **Note:** This configuration uses UV to run the fedspeak server in a src-based package structure. The API endpoint connects to the Cloud Run backend service that handles all database operations and FOMC statement retrieval.
+> **Note:** Replace `<PATH_TO_FEDSPEAK_MCP_SERVER>` with the absolute path to your clone of this repository. The API endpoint connects to the Cloud Run backend service that handles all database operations and FOMC statement retrieval.
 
 ## Available Tools
 
@@ -105,4 +101,4 @@ To use with Claude for Desktop, add this server to your Claude configuration fil
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
